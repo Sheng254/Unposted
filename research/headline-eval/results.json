@@ -1,0 +1,172 @@
+{
+  "tuning": {
+    "headlines": 400,
+    "signals": 65,
+    "sentToAi": 71,
+    "before": {
+      "right": 30,
+      "falseAlarms": 0,
+      "missed": 35,
+      "precision": 100,
+      "recall": 46.2,
+      "wrong": [],
+      "misses": [
+        "AI inference startup Baseten reportedly raising $1.5B months after its last mega-round (funding)",
+        "EliseAI Hits $4B Valuation in $350M Round Led by a16z and Bessemer (funding)",
+        "Maryland, Baltimore County announce Anduril Industries to invest $3.7B in Arsenal-2 (expansion)",
+        "AI startup Discovery Loop seeks around $50 billion valuation, Business Insider reports (funding)",
+        "Report: AI landlord EliseAI targets $3.7B valuation with $300M raise from a16z and Bessemer (funding)",
+        "Ketan Khatri Joins Baseten as Head of Compute Supply Operations (leadership)",
+        "Grafana Labs in Talk to Raise at $9 Billion Valuation (funding)",
+        "VoidZero is joining Cloudflare (growth)",
+        "Cognition AI valued at $48bn after $2bn Series E financing (funding)",
+        "Google-Blackstone's TPU neocloud named Crux AI, hires Meta's data center engineering head Alan Duong (leadership)",
+        "AI data center startup Fluidstack in talks for $1B round at $18B valuation months after hitting $7.5B, says report (funding)",
+        "Cribl Expands Security Portfolio with Radiant AI SOC Acquisition (growth)",
+        "$3.7 billion investment, 3,100 jobs announced by Anduril Industries for new Baltimore County shipyard (expansion)",
+        "AI startup EliseAI valued at $4 billion in latest funding round (funding)",
+        "AI Startup Cognition in New Funding Talks at $40 Billion Value (funding)",
+        "Situational Awareness Pitches Investors on Fluidstack Fundraise (funding)",
+        "Latham & Watkins Advises Cognition on US$2 Billion-Plus Series E (funding)",
+        "Broker Alpaca Raises $435 Million, Explores Prime Broking Entry (funding)",
+        "Welcoming TierZero to Cognition (growth)",
+        "Beautiful.ai Launches Context-Aware AI Workflow and Secures $45M Investment from General Catalyst to Accelerate Global Growth (funding)",
+        "Commonwealth Fusion Systems aims to complete demonstration reactor with $1B funding round (funding)",
+        "Fluidstack targets $18B valuation as Jane Street leads $1B raise (funding)",
+        "CIBC Innovation Banking Provides Growth Capital to Gradient AI (funding)",
+        "JLL Thailand delivers Agoda Bangkok's transformational employee-centric tech campus (expansion)",
+        "Fluidstack confirms $830M Series A at $7.5B valuation, larger than earlier $750M reports (funding)",
+        "Astranis Adds $450 Million to Meet Surging Demand for Advanced High-Orbit Spacecraft (funding)",
+        "DeepL buys Mixhalo's voice technology and cuts 250 jobs on the same day (growth)",
+        "Brazilian AI Legal Startup Enter Valued at $1.2 Billion in Round (funding)",
+        "Anduril Industries Chooses Maryland For $3.7B Shipyard (expansion)",
+        "Alpaca Secures MAS In-Principle Approval to Launch Brokerage Services in Singapore (expansion)",
+        "Peter Thiel-Backed AI Startup Cognition Raises Funds at $48 Billion Valuation (funding)",
+        "Archera Surpasses $5.6 Billion in Cloud and AI Spend Under Management, Closes Series C Led by Pivot Investment Partners, and Expands Insurance-Backed Cloud Commitments (funding)",
+        "AI Startup Discovery Loop, founded by former Google Chief Scientist Jeff Dean, seeks to raise funds at $50 bn valuation (funding)",
+        "Pipeline: Guidelight Expands IOP Program; Blackbird Health Opens Pennsylvania Location (expansion)",
+        "Baseten Nears $1.5 Billion Funding Round as Inference Demand Surges (funding)"
+      ]
+    },
+    "promptOnly": {
+      "right": 57,
+      "falseAlarms": 13,
+      "missed": 8,
+      "precision": 81.4,
+      "recall": 87.7,
+      "wrong": [
+        "Fran Loftus, Chief Experience Officer, EliseAI – Interview Series (read as leadership)",
+        "Censys Expands Its Internet Map to Include DNS Intelligence (read as expansion)",
+        "DeepL: Cologne's $2 Billion AI Translation Unicorn (read as funding)",
+        "James Hunsaker - CEO, Category Labs; Co-founder, Monad (read as leadership)",
+        "Startup Astranis expands SpaceX launch deal to deploy 6 satellites (SPCX:NASDAQ) (read as expansion)",
+        "Agoda, Emerging Travel Group expand hotel distribution (read as expansion)",
+        "Google-Blackstone's TPU neocloud named Crux AI, hires Meta's data center engineering head Alan Duong (read as hiring, is leadership)",
+        "Automate 2026 C-Suite Q&A: Todd Boone, VP, North America at Dexory (read as leadership)",
+        "Dexory expands warehouse intelligence and robotics safety capabilities with NVIDIA - Logistics Magazine (read as expansion)",
+        "Pentagon Negotiates $5B Fluidstack Loan for AI Power and Cooling Supply (read as funding)",
+        "Baseten joins OpenAI B2B Marketplace, bringing open models into Codex (read as expansion)",
+        "Fluidstack drops data center projects in France to focus on US - report (read as expansion)",
+        "Teen AI prodigy Nathan Chen said to be joining US start-up Discovery Loop (read as leadership)"
+      ],
+      "misses": [
+        "Maryland, Baltimore County announce Anduril Industries to invest $3.7B in Arsenal-2 (expansion)",
+        "VoidZero is joining Cloudflare (growth)",
+        "Welcoming TierZero to Cognition (growth)",
+        "Beautiful.ai Launches Context-Aware AI Workflow and Secures $45M Investment from General Catalyst to Accelerate Global Growth (funding)",
+        "CIBC Innovation Banking Provides Growth Capital to Gradient AI (funding)",
+        "Alpaca Secures MAS In-Principle Approval to Launch Brokerage Services in Singapore (expansion)",
+        "Pipeline: Guidelight Expands IOP Program; Blackbird Health Opens Pennsylvania Location (expansion)"
+      ]
+    },
+    "after": {
+      "right": 57,
+      "falseAlarms": 5,
+      "missed": 8,
+      "precision": 91.9,
+      "recall": 87.7,
+      "wrong": [
+        "DeepL: Cologne's $2 Billion AI Translation Unicorn (read as funding)",
+        "Google-Blackstone's TPU neocloud named Crux AI, hires Meta's data center engineering head Alan Duong (read as hiring, is leadership)",
+        "Pentagon Negotiates $5B Fluidstack Loan for AI Power and Cooling Supply (read as funding)",
+        "Fluidstack drops data center projects in France to focus on US - report (read as expansion)",
+        "Teen AI prodigy Nathan Chen said to be joining US start-up Discovery Loop (read as leadership)"
+      ],
+      "misses": [
+        "Maryland, Baltimore County announce Anduril Industries to invest $3.7B in Arsenal-2 (expansion)",
+        "VoidZero is joining Cloudflare (growth)",
+        "Welcoming TierZero to Cognition (growth)",
+        "Beautiful.ai Launches Context-Aware AI Workflow and Secures $45M Investment from General Catalyst to Accelerate Global Growth (funding)",
+        "CIBC Innovation Banking Provides Growth Capital to Gradient AI (funding)",
+        "Alpaca Secures MAS In-Principle Approval to Launch Brokerage Services in Singapore (expansion)",
+        "Pipeline: Guidelight Expands IOP Program; Blackbird Health Opens Pennsylvania Location (expansion)"
+      ]
+    }
+  },
+  "holdout": {
+    "headlines": 200,
+    "signals": 20,
+    "sentToAi": 56,
+    "before": {
+      "right": 10,
+      "falseAlarms": 0,
+      "missed": 10,
+      "precision": 100,
+      "recall": 50,
+      "wrong": [],
+      "misses": [
+        "Alembic Pharma Sets Up New Subsidiary in Thailand to Expand Global Presence (expansion)",
+        "Fluidstack Begins $4 Billion AI Data Center Project in Cameron County (expansion)",
+        "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop (funding)",
+        "Alembic Pharmaceuticals Incorporates German Subsidiary Under SEBI Regulation 30 (expansion)",
+        "Modal Baseten Funding Talks Put AI Infrastructure Valuations to the Test (funding)",
+        "Baseten Valuation Set to Hit $30 Billion in $2B Round (funding)",
+        "AI startup Discovery Loop said to seek $50B valuation (funding)",
+        "Startups Modal, Baseten in Funding Talks to Help Businesses Run AI (funding)",
+        "Google-affiliated AI startup Discovery Loop reportedly launches new funding round, targeting $50 billion valuation (funding)",
+        "Cribl Advances AI-Powered Security Operations with New AI SOC Acquisition (growth)"
+      ]
+    },
+    "promptOnly": {
+      "right": 17,
+      "falseAlarms": 8,
+      "missed": 3,
+      "precision": 68,
+      "recall": 85,
+      "wrong": [
+        "Alembic Pharma Secures USFDA Approval For $110M Market Otic Suspension (read as growth)",
+        "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop (read as leadership, is funding)",
+        "Baseten's $13B bet on 100x inference demand — and open source as the antidote to centralised AI (read as funding)",
+        "'We make people feel something as a result of our work:' Figma's chief design officer on how to build impactful technology (read as leadership)",
+        "The Pentagon Is In Talks To Lend AI Startup Fluidstack $5 Billion (read as funding)",
+        "Oxford dropout and two Fluidstack co-founders become billionaires after AI startup reaches $18B valuation (read as funding)",
+        "Fluidstack Abandons $11B France AI Data Center Projects, Pivoting to US expansion (read as expansion)",
+        "Gradient AI expands Renewal Analytics for group health insurers (read as expansion)"
+      ],
+      "misses": [
+        "Alembic Pharmaceuticals Incorporates German Subsidiary Under SEBI Regulation 30 (expansion)",
+        "Startups Modal, Baseten in Funding Talks to Help Businesses Run AI (funding)"
+      ]
+    },
+    "after": {
+      "right": 16,
+      "falseAlarms": 5,
+      "missed": 4,
+      "precision": 76.2,
+      "recall": 80,
+      "wrong": [
+        "Alembic Pharma Secures USFDA Approval For $110M Market Otic Suspension (read as growth)",
+        "Baseten's $13B bet on 100x inference demand — and open source as the antidote to centralised AI (read as funding)",
+        "The Pentagon Is In Talks To Lend AI Startup Fluidstack $5 Billion (read as funding)",
+        "Oxford dropout and two Fluidstack co-founders become billionaires after AI startup reaches $18B valuation (read as funding)",
+        "Fluidstack Abandons $11B France AI Data Center Projects, Pivoting to US expansion (read as expansion)"
+      ],
+      "misses": [
+        "Fluidstack Begins $4 Billion AI Data Center Project in Cameron County (expansion)",
+        "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop (funding)",
+        "Alembic Pharmaceuticals Incorporates German Subsidiary Under SEBI Regulation 30 (expansion)",
+        "Startups Modal, Baseten in Funding Talks to Help Businesses Run AI (funding)"
+      ]
+    }
+  }
+}

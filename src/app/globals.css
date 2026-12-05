@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Design tokens. The default Tailwind palette and font scale are disabled, so only
+ * semantic tokens exist as utilities (bg-surface, text-fg-muted, border-border, ...).
+ */
+@theme {
+  --color-*: initial;
+  --text-*: initial;
+  --shadow-*: initial;
+  --radius-*: initial;
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-soft-fg: var(--accent-soft-fg);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-soft-fg: var(--success-soft-fg);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-soft-fg: var(--warning-soft-fg);
+  --color-danger: var(--danger);
+  --color-danger-hover: var(--danger-hover);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-soft-fg: var(--danger-soft-fg);
+  --color-overlay: var(--overlay);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.8125rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 0.875rem;
+  --text-base--line-height: 1.375rem;
+  --text-md: 1rem;
+  --text-md--line-height: 1.5rem;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.75rem;
+  --text-xl: 1.5rem;
+  --text-xl--line-height: 2rem;
+  --text-2xl: 2rem;
+  --text-2xl--line-height: 2.5rem;
+  --text-3xl: 2.75rem;
+  --text-3xl--line-height: 3.125rem;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px 0 var(--shadow-color);
+  --shadow-md: 0 4px 12px -2px var(--shadow-color), 0 1px 2px 0 var(--shadow-color);
+  --shadow-lg: 0 16px 40px -8px var(--shadow-color), 0 2px 6px 0 var(--shadow-color);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+
+  --animate-fade-in: fade-in 160ms ease-out;
+  --animate-slide-up: slide-up 180ms ease-out;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+:root {
+  color-scheme: light;
+  --bg: oklch(0.985 0.002 250);
+  --surface: oklch(1 0 0);
+  --surface-2: oklch(0.97 0.003 250);
+  --surface-3: oklch(0.945 0.004 250);
+  --border: oklch(0.915 0.004 250);
+  --border-strong: oklch(0.855 0.006 250);
+  --fg: oklch(0.21 0.012 255);
+  --fg-muted: oklch(0.44 0.012 255);
+  --fg-subtle: oklch(0.53 0.01 255);
+  --accent: oklch(0.49 0.17 258);
+  --accent-hover: oklch(0.44 0.17 258);
+  --accent-fg: oklch(0.99 0 0);
+  --accent-soft: oklch(0.955 0.025 258);
+  --accent-soft-fg: oklch(0.42 0.15 258);
+  --success: oklch(0.55 0.13 152);
+  --success-soft: oklch(0.96 0.035 152);
+  --success-soft-fg: oklch(0.4 0.1 152);
+  --warning: oklch(0.7 0.14 70);
+  --warning-soft: oklch(0.965 0.04 85);
+  --warning-soft-fg: oklch(0.45 0.1 60);
+  --danger: oklch(0.55 0.2 27);
+  --danger-hover: oklch(0.5 0.2 27);
+  --danger-soft: oklch(0.96 0.025 27);
+  --danger-soft-fg: oklch(0.46 0.17 27);
+  --overlay: oklch(0.2 0.01 255 / 0.32);
+  --shadow-color: oklch(0.2 0.01 255 / 0.07);
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: oklch(0.165 0.006 260);
+  --surface: oklch(0.195 0.007 260);
+  --surface-2: oklch(0.225 0.008 260);
+  --surface-3: oklch(0.26 0.009 260);
+  --border: oklch(0.28 0.009 260);
+  --border-strong: oklch(0.35 0.01 260);
+  --fg: oklch(0.95 0.004 260);
+  --fg-muted: oklch(0.76 0.008 260);
+  --fg-subtle: oklch(0.64 0.01 260);
+  --accent: oklch(0.7 0.14 258);
+  --accent-hover: oklch(0.75 0.13 258);
+  --accent-fg: oklch(0.17 0.02 258);
+  --accent-soft: oklch(0.29 0.06 258);
+  --accent-soft-fg: oklch(0.85 0.08 258);
+  --success: oklch(0.7 0.14 152);
+  --success-soft: oklch(0.28 0.05 152);
+  --success-soft-fg: oklch(0.84 0.1 152);
+  --warning: oklch(0.78 0.13 75);
+  --warning-soft: oklch(0.3 0.05 75);
+  --warning-soft-fg: oklch(0.86 0.1 80);
+  --danger: oklch(0.66 0.19 25);
+  --danger-hover: oklch(0.7 0.18 25);
+  --danger-soft: oklch(0.29 0.07 25);
+  --danger-soft-fg: oklch(0.85 0.09 25);
+  --overlay: oklch(0.05 0 0 / 0.6);
+  --shadow-color: oklch(0 0 0 / 0.35);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+    font-feature-settings: "cv11", "ss01";
+  }
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--accent-soft-fg);
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 1ms !important;
+      transition-duration: 1ms !important;
+    }
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
